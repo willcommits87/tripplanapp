@@ -1,0 +1,25 @@
+{
+ "origin": "OAK",
+ "dest": "LHR",
+ "pax": 2,
+ "note": "OAK to London, outbound",
+ "window": [
+  "2027-06"
+ ],
+ "updated": "2026-12-30",
+ "price": 650,
+ "best_date": "2027-02-23",
+ "basis": "barometer",
+ "carrier": "F9",
+ "transfers": 3,
+ "history": [
+  {
+   "day": "2026-12-30",
+   "price": 650,
+   "best_date": "2027-02-23",
+   "basis": "barometer"
+  }
+ ],
+ "events": [],
+ "schedule": null
+}

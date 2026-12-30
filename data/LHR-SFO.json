@@ -6,7 +6,7 @@
  "window": [
   "2027-07"
  ],
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "price": 788,
  "best_date": "2027-02-04",
  "basis": "barometer",
@@ -693,6 +693,12 @@
   },
   {
    "day": "2026-12-29",
+   "price": 788,
+   "best_date": "2027-02-04",
+   "basis": "barometer"
+  },
+  {
+   "day": "2026-12-30",
    "price": 788,
    "best_date": "2027-02-04",
    "basis": "barometer"
