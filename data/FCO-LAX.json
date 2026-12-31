@@ -6,9 +6,9 @@
  "window": [
   "2027-07"
  ],
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "price": 660,
- "best_date": "2027-02-04",
+ "best_date": "2027-03-04",
  "basis": "barometer",
  "carrier": "TP",
  "transfers": 1,
@@ -696,16 +696,15 @@
    "price": 660,
    "best_date": "2027-02-04",
    "basis": "barometer"
+  },
+  {
+   "day": "2026-12-31",
+   "price": 660,
+   "best_date": "2027-03-04",
+   "basis": "barometer"
   }
  ],
  "events": [
-  {
-   "day": "2026-09-15",
-   "kind": "move",
-   "title": "Sharp rise",
-   "detail": "No schedule change recorded — demand or fare-bucket move",
-   "delta": 506
-  },
   {
    "day": "2026-09-15",
    "kind": "window",
@@ -978,6 +977,13 @@
    "title": "Cheapest date moved",
    "detail": "Best departure shifted 2027-02-10 to 2027-02-04",
    "delta": -2
+  },
+  {
+   "day": "2026-12-31",
+   "kind": "window",
+   "title": "Cheapest date moved",
+   "detail": "Best departure shifted 2027-02-04 to 2027-03-04",
+   "delta": 0
   }
  ],
  "schedule": null

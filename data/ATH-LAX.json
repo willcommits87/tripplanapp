@@ -6,11 +6,11 @@
  "window": [
   "2027-07"
  ],
- "updated": "2026-12-30",
- "price": 738,
- "best_date": "2027-02-10",
+ "updated": "2026-12-31",
+ "price": 748,
+ "best_date": "2027-03-05",
  "basis": "barometer",
- "carrier": "FR",
+ "carrier": "W6",
  "transfers": 3,
  "history": [
   {
@@ -455,6 +455,12 @@
    "price": 738,
    "best_date": "2027-02-10",
    "basis": "barometer"
+  },
+  {
+   "day": "2026-12-31",
+   "price": 748,
+   "best_date": "2027-03-05",
+   "basis": "barometer"
   }
  ],
  "events": [
@@ -709,6 +715,13 @@
    "title": "Cheapest date moved",
    "detail": "Best departure shifted 2027-02-18 to 2027-02-10",
    "delta": -130
+  },
+  {
+   "day": "2026-12-31",
+   "kind": "window",
+   "title": "Cheapest date moved",
+   "detail": "Best departure shifted 2027-02-10 to 2027-03-05",
+   "delta": 10
   }
  ],
  "schedule": null

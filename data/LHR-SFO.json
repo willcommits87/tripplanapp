@@ -6,9 +6,9 @@
  "window": [
   "2027-07"
  ],
- "updated": "2026-12-30",
- "price": 788,
- "best_date": "2027-02-04",
+ "updated": "2026-12-31",
+ "price": 692,
+ "best_date": "2027-03-21",
  "basis": "barometer",
  "carrier": "VY",
  "transfers": 2,
@@ -702,23 +702,15 @@
    "price": 788,
    "best_date": "2027-02-04",
    "basis": "barometer"
+  },
+  {
+   "day": "2026-12-31",
+   "price": 692,
+   "best_date": "2027-03-21",
+   "basis": "barometer"
   }
  ],
  "events": [
-  {
-   "day": "2026-09-07",
-   "kind": "window",
-   "title": "Cheapest date moved",
-   "detail": "Best departure shifted 2026-11-26 to 2026-11-12",
-   "delta": 76
-  },
-  {
-   "day": "2026-09-10",
-   "kind": "window",
-   "title": "Cheapest date moved",
-   "detail": "Best departure shifted 2026-11-12 to 2026-11-20",
-   "delta": -18
-  },
   {
    "day": "2026-09-17",
    "kind": "window",
@@ -984,6 +976,20 @@
    "title": "Cheapest date moved",
    "detail": "Best departure shifted 2027-07-06 to 2027-02-04",
    "delta": -386
+  },
+  {
+   "day": "2026-12-31",
+   "kind": "move",
+   "title": "Sharp drop",
+   "detail": "No schedule change recorded — demand or fare-bucket move",
+   "delta": -96
+  },
+  {
+   "day": "2026-12-31",
+   "kind": "window",
+   "title": "Cheapest date moved",
+   "detail": "Best departure shifted 2027-02-04 to 2027-03-21",
+   "delta": -96
   }
  ],
  "schedule": null
