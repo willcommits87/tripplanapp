@@ -1,0 +1,25 @@
+{
+ "origin": "CUN",
+ "dest": "ONT",
+ "pax": 2,
+ "note": "Cancun home to ONT, return",
+ "window": [
+  "2027-07"
+ ],
+ "updated": "2027-01-01",
+ "price": 470,
+ "best_date": "2027-04-06",
+ "basis": "barometer",
+ "carrier": "Y4",
+ "transfers": 1,
+ "history": [
+  {
+   "day": "2027-01-01",
+   "price": 470,
+   "best_date": "2027-04-06",
+   "basis": "barometer"
+  }
+ ],
+ "events": [],
+ "schedule": null
+}

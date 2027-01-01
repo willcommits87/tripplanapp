@@ -6,12 +6,12 @@
  "window": [
   "2027-07"
  ],
- "updated": "2026-12-31",
- "price": 660,
- "best_date": "2027-03-04",
- "basis": "barometer",
- "carrier": "TP",
- "transfers": 1,
+ "updated": "2027-01-01",
+ "price": 1094,
+ "best_date": "2027-07-04",
+ "basis": "window",
+ "carrier": "RO",
+ "transfers": 3,
  "history": [
   {
    "day": "2026-09-02",
@@ -702,23 +702,15 @@
    "price": 660,
    "best_date": "2027-03-04",
    "basis": "barometer"
+  },
+  {
+   "day": "2027-01-01",
+   "price": 1094,
+   "best_date": "2027-07-04",
+   "basis": "window"
   }
  ],
  "events": [
-  {
-   "day": "2026-09-15",
-   "kind": "window",
-   "title": "Cheapest date moved",
-   "detail": "Best departure shifted 2026-12-11 to 2027-07-12",
-   "delta": 506
-  },
-  {
-   "day": "2026-09-22",
-   "kind": "window",
-   "title": "Cheapest date moved",
-   "detail": "Best departure shifted 2027-07-12 to 2027-07-26",
-   "delta": 32
-  },
   {
    "day": "2026-09-29",
    "kind": "move",
@@ -984,6 +976,20 @@
    "title": "Cheapest date moved",
    "detail": "Best departure shifted 2027-02-04 to 2027-03-04",
    "delta": 0
+  },
+  {
+   "day": "2027-01-01",
+   "kind": "move",
+   "title": "Sharp rise",
+   "detail": "No schedule change recorded — demand or fare-bucket move",
+   "delta": 434
+  },
+  {
+   "day": "2027-01-01",
+   "kind": "window",
+   "title": "Cheapest date moved",
+   "detail": "Best departure shifted 2027-03-04 to 2027-07-04",
+   "delta": 434
   }
  ],
  "schedule": null
